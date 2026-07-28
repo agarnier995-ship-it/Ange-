@@ -1,0 +1,6 @@
+{
+  "name": "EduGestion",
+  "description": "Gestion scolaire moderne pour directeurs, enseignants, élèves et parents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
